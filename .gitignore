@@ -1,0 +1,11 @@
+# Never commit your AoC session cookie
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Note: Advent of Code asks that you do not publish puzzle text or inputs in public repos.
+# If this repo will be PUBLIC, uncomment the two lines below before pushing:
+# day_*/input.txt
+# day_*/problem.md
